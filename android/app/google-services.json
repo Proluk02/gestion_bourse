@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "840842738465",
+    "project_id": "gestion-bourse-dcb6d",
+    "storage_bucket": "gestion-bourse-dcb6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840842738465:android:7f3400a7093bde73e75c60",
+        "android_client_info": {
+          "package_name": "com.example.gestion_bourse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_bfMGRviOfBmm6qGhXJ6X2OLwJRQhsew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

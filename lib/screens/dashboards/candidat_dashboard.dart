@@ -1,0 +1,21 @@
+import 'package:flutter/material.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+
+class CandidatDashboard extends StatelessWidget {
+  const CandidatDashboard({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Espace Candidat"),
+        actions: [
+          IconButton(
+              onPressed: () => FirebaseAuth.instance.signOut(),
+              icon: const Icon(Icons.logout))
+        ],
+      ),
+      body: const Center(child: Text("Bienvenue, Candidat !")),
+    );
+  }
+}
